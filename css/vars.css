@@ -14,8 +14,8 @@
     --color-white: hsl(var(--color-white-hsl));
     
     /* my colours */
-    --dark-bg: #1C1B22; /* #1C1B22 */
-    --light-bg: #F0F0F4;
+    --dark-bg: #181419;
+    --light-bg: #fff;
 
     /* Font-families */
     --font-monospace: "Fira Code", ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace;
